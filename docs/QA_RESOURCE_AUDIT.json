@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "resource_xml_files_checked": 64,
+  "kotlin_source_files_checked": 36,
+  "id_refs": 96,
+  "xml_ids": 109,
+  "drawable_refs": 14,
+  "layout_refs": 11,
+  "errors": [],
+  "warnings": [],
+  "limitations": [
+    "No Android SDK available: cannot compile/link resources",
+    "No physical Android UI rendering available"
+  ]
+}

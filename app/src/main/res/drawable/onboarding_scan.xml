@@ -1,0 +1,59 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="280dp"
+    android:viewportWidth="320"
+    android:viewportHeight="280">
+
+    <path
+        android:fillColor="#EDF4FF"
+        android:pathData="M160,140m-116,0a116,116 0,1 0,232 0a116,116 0,1 0,-232 0" />
+
+    <!-- Bayangan dan kartu e-tiket -->
+    <path
+        android:fillColor="#D6E4FF"
+        android:pathData="M93,28Q93,16 105,16L229,16Q241,16 241,28L241,246Q241,258 229,258L105,258Q93,258 93,246Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M85,20Q85,8 97,8L221,8Q233,8 233,20L233,238Q233,250 221,250L97,250Q85,250 85,238Z" />
+
+    <!-- Kepala tiket -->
+    <path
+        android:fillColor="#1769FF"
+        android:pathData="M85,20Q85,8 97,8L221,8Q233,8 233,20L233,72L85,72Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M103,29L196,29L196,37L103,37Z" />
+    <path
+        android:fillColor="#B6CDFF"
+        android:pathData="M103,46L167,46L167,51L103,51Z" />
+
+    <!-- QR ilustratif -->
+    <path
+        android:fillColor="#102340"
+        android:fillType="evenOdd"
+        android:pathData="M109,92L147,92L147,130L109,130ZM117,100L139,100L139,122L117,122ZM171,92L209,92L209,130L171,130ZM179,100L201,100L201,122L179,122ZM109,154L147,154L147,192L109,192ZM117,162L139,162L139,184L117,184Z" />
+    <path
+        android:fillColor="#102340"
+        android:pathData="M123,106L133,106L133,116L123,116ZM185,106L195,106L195,116L185,116ZM123,168L133,168L133,178L123,178ZM155,92L163,92L163,114L155,114ZM155,122L163,122L163,146L155,146ZM109,138L133,138L133,146L109,146ZM141,138L149,138L149,154L141,154ZM171,138L187,138L187,146L171,146ZM195,138L209,138L209,162L201,162L201,146L195,146ZM155,162L171,162L171,178L163,178L163,192L155,192ZM179,154L195,154L195,170L179,170ZM179,178L187,178L187,192L179,192ZM195,178L209,178L209,192L195,192Z" />
+
+    <path
+        android:strokeColor="#D6E4FF"
+        android:strokeWidth="2"
+        android:pathData="M99,210L219,210" />
+    <path
+        android:fillColor="#A1B1C8"
+        android:pathData="M115,225L187,225L187,230L115,230Z" />
+
+    <!-- Tanda validasi -->
+    <path
+        android:fillColor="#DDF8EC"
+        android:pathData="M237,202m-32,0a32,32 0,1 0,64 0a32,32 0,1 0,-64 0" />
+    <path
+        android:strokeColor="#14875B"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000"
+        android:pathData="M222,202L232,212L251,192" />
+
+</vector>

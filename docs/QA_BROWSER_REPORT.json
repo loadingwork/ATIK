@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "desktop_screenshots": {
+    "home": {
+      "screenshot": "QA_VISUAL_home.png",
+      "rendered_dom_chars": 1764308
+    },
+    "explore": {
+      "screenshot": "QA_VISUAL_explore.png",
+      "rendered_dom_chars": 1348171
+    },
+    "dashboard": {
+      "screenshot": "QA_VISUAL_dashboard.png",
+      "rendered_dom_chars": 254212
+    },
+    "account": {
+      "screenshot": "QA_VISUAL_account.png",
+      "rendered_dom_chars": 18135
+    },
+    "detail": {
+      "screenshot": "QA_VISUAL_detail.png",
+      "rendered_dom_chars": 237816
+    },
+    "methods": {
+      "screenshot": "QA_VISUAL_methods.png",
+      "rendered_dom_chars": 240484
+    }
+  },
+  "mobile_screenshot": "QA_VISUAL_MOBILE.png",
+  "mobile_routes_checked": 48,
+  "browser_errors": [],
+  "conditions": "Chromium set_content with inlined asset data; visual QA is representative desktop Chromium, not Android UI"
+}

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical">
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="12dp" android:background="@drawable/atik_eof_note"
+        android:text="Dokumen privat · Untuk pemeriksaan penyelenggara"
+        android:textSize="12sp" android:textColor="@color/atik_eof_navy" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="16dp" android:layout_marginBottom="8dp"
+        android:text="Periksa dokumen Anda" android:textStyle="bold"
+        android:textSize="18sp" android:textColor="@color/atik_eof_navy" />
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp" android:textSize="13sp"
+        android:textColor="@color/atik_eof_muted"
+        android:text="JPEG / PNG · Maksimal 5 MB per file. Unggah belum berarti terverifikasi." />
+    <include android:id="@+id/atik_eof_v5_ktp_card"
+        layout="@layout/atik_eof_document_card_v5" />
+    <include android:id="@+id/atik_eof_v5_selfie_card"
+        layout="@layout/atik_eof_document_card_v5" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:background="@drawable/atik_eof_card" android:padding="16dp"
+        android:orientation="vertical">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Bukti kepemilikan rekening" android:textSize="16sp"
+            android:textStyle="bold" android:textColor="@color/atik_eof_navy" />
+        <TextView android:id="@+id/atik_eof_v5_bank_status"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:textSize="13sp"
+            android:textColor="@color/atik_eof_muted" />
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/atik_eof_v5_open_bank"
+            style="@style/Widget.MaterialComponents.Button.TextButton"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_gravity="end" android:minHeight="48dp"
+            android:text="Ke rekening" android:textAllCaps="false" />
+    </LinearLayout>
+</LinearLayout>

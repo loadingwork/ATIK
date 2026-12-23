@@ -1,0 +1,82 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="280dp"
+    android:viewportWidth="320"
+    android:viewportHeight="280">
+
+    <!-- Latar melingkar -->
+    <path
+        android:fillColor="#EDF4FF"
+        android:pathData="M160,140m-116,0a116,116 0,1 0,232 0a116,116 0,1 0,-232 0" />
+
+    <!-- Kartu kiri -->
+    <path
+        android:fillColor="#C9DBFF"
+        android:pathData="M24,79L104,58L141,203L61,224Z" />
+    <path
+        android:fillColor="#8BAFFF"
+        android:pathData="M30,85L100,67L124,158L54,176Z" />
+
+    <!-- Kartu kanan -->
+    <path
+        android:fillColor="#D8CDFF"
+        android:pathData="M218,58L296,81L257,224L179,202Z" />
+    <path
+        android:fillColor="#AD93F4"
+        android:pathData="M222,68L287,87L263,175L198,156Z" />
+
+    <!-- Bayangan kartu utama -->
+    <path
+        android:fillColor="#DAE6FB"
+        android:pathData="M91,36Q91,22 105,22L221,22Q235,22 235,36L235,242Q235,256 221,256L105,256Q91,256 91,242Z" />
+
+    <!-- Kartu utama -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M85,30Q85,16 99,16L215,16Q229,16 229,30L229,236Q229,250 215,250L99,250Q85,250 85,236Z" />
+
+    <!-- Bilah pencarian -->
+    <path
+        android:fillColor="#EDF4FF"
+        android:pathData="M99,32L215,32L215,53L99,53Z" />
+    <path
+        android:fillColor="#A7BFEA"
+        android:pathData="M110,40L167,40L167,45L110,45Z" />
+
+    <!-- Poster konser -->
+    <path
+        android:fillColor="#1769FF"
+        android:pathData="M99,65L215,65L215,161L99,161Z" />
+    <path
+        android:fillColor="#508FFF"
+        android:pathData="M99,65L144,65L183,161L99,161Z" />
+    <path
+        android:fillColor="#FFC86B"
+        android:pathData="M175,91m-17,0a17,17 0,1 0,34 0a17,17 0,1 0,-34 0" />
+    <path
+        android:fillColor="#102F78"
+        android:pathData="M99,144L119,126L138,142L160,118L185,141L215,123L215,161L99,161Z" />
+
+    <!-- Detail acara -->
+    <path
+        android:fillColor="#102340"
+        android:pathData="M99,175L194,175L194,183L99,183Z" />
+    <path
+        android:fillColor="#A1B1C8"
+        android:pathData="M99,191L169,191L169,196L99,196Z" />
+    <path
+        android:fillColor="#1769FF"
+        android:pathData="M99,211L151,211L151,219L99,219Z" />
+    <path
+        android:fillColor="#EDF4FF"
+        android:pathData="M176,207L215,207L215,228L176,228Z" />
+
+    <!-- Aksen -->
+    <path
+        android:fillColor="#FFC86B"
+        android:pathData="M48,39L52,48L62,52L52,56L48,66L44,56L34,52L44,48Z" />
+    <path
+        android:fillColor="#1769FF"
+        android:pathData="M276,211m-5,0a5,5 0,1 0,10 0a5,5 0,1 0,-10 0" />
+
+</vector>

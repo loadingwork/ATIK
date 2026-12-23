@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Warna autentikasi -->
+    <color name="auth_primary">#1769FF</color>
+    <color name="auth_heading">#102340</color>
+    <color name="auth_body">#52627A</color>
+    <color name="auth_surface">#FFFFFF</color>
+    <color name="auth_soft">#EDF4FF</color>
+    <color name="auth_outline">#DCE5F2</color>
+
+    <!-- Header dan identitas -->
+    <string name="auth_brand_description">ATIK — Asisten Tiket</string>
+    <string name="auth_header_headline">Momen seru,\ndimulai di sini.</string>
+
+    <!-- Kepala panel tiket -->
+    <string name="auth_login_title">Masuk ke ATIK</string>
+    <string name="auth_login_description">Satu akun, banyak pengalaman.</string>
+
+    <!-- Pilihan akun -->
+    <string name="auth_role_label">Masuk sebagai</string>
+    <string name="auth_role_buyer">Pembeli</string>
+    <string name="auth_role_eo">Penyelenggara</string>
+
+    <!-- Formulir -->
+    <string name="auth_email_label">Email</string>
+    <string name="auth_email_placeholder">nama@email.com</string>
+    <string name="auth_password_label">Kata sandi</string>
+
+    <!-- Tindakan -->
+    <string name="auth_forgot_password">Lupa kata sandi?</string>
+    <string name="auth_login_action">Masuk</string>
+    <string name="auth_register_question">Belum punya akun?</string>
+    <string name="auth_register_action">Daftar sekarang</string>
+
+    <string name="auth_header_first_line">Momen seru,</string>
+    <string name="auth_header_second_line">dimulai di sini.</string>
+
+</resources>

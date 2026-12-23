@@ -1,0 +1,75 @@
+
+<vector
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="400dp"
+    android:height="210dp"
+    android:viewportWidth="400"
+    android:viewportHeight="210">
+
+    <!-- BACKGROUND UTAMA NAVY - ELECTRIC BLUE -->
+    <path
+        android:pathData="M0,0 L400,0 L400,210 L0,210 Z">
+
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="80"
+                android:endX="400"
+                android:endY="120"
+                android:startColor="#073684"
+                android:centerColor="#0954C0"
+                android:endColor="#087DEB" />
+        </aapt:attr>
+
+    </path>
+
+    <!-- LENGKUNGAN BIRU BESAR -->
+    <path
+        android:pathData="M0,0 L265,0 C225,27 185,60 157,102 C122,155 72,173 0,151 Z">
+
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="0"
+                android:startY="15"
+                android:endX="250"
+                android:endY="170"
+                android:startColor="#145AD0"
+                android:endColor="#297DF6" />
+        </aapt:attr>
+
+    </path>
+
+    <!-- GELOMBANG NAVY KANAN -->
+    <path
+        android:fillColor="#084BAA"
+        android:fillAlpha="0.48"
+        android:pathData="M208,0 L400,0 L400,99 C362,125 333,122 305,105 C266,80 257,35 208,0 Z" />
+
+    <!-- LENGKUNGAN TURQUOISE -->
+    <path
+        android:pathData="M205,210 C230,174 255,143 287,124 C320,106 354,111 383,126 C389,129 395,134 400,138 L400,210 Z">
+
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="251"
+                android:startY="111"
+                android:endX="395"
+                android:endY="203"
+                android:startColor="#2CF1EC"
+                android:centerColor="#12CADF"
+                android:endColor="#0877D9" />
+        </aapt:attr>
+
+    </path>
+
+    <!-- GELOMBANG HALUS BAGIAN BAWAH -->
+    <path
+        android:fillColor="#063DAB"
+        android:fillAlpha="0.38"
+        android:pathData="M0,184 C57,202 114,201 168,183 C212,169 251,170 296,186 C336,202 371,197 400,184 L400,210 L0,210 Z" />
+
+</vector>

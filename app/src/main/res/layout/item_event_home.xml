@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" android:id="@+id/eventHomeCard" android:layout_width="210dp" android:layout_height="wrap_content" android:layout_marginEnd="12dp" android:layout_marginBottom="10dp" android:clickable="true" android:focusable="true" android:foreground="?attr/selectableItemBackground" app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="14dp" app:cardElevation="1dp" app:strokeColor="#E1E9F5" app:strokeWidth="1dp">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="100dp">
+            <ImageView android:id="@+id/imgHomeEvent" tools:src="@drawable/poster_senja" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="centerCrop" android:contentDescription="Poster acara" />
+            <com.google.android.material.card.MaterialCardView android:id="@+id/homeCategoryBadge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="top|start" android:layout_margin="8dp" app:cardBackgroundColor="#F5FFFFFF" app:cardCornerRadius="10dp" app:cardElevation="0dp">
+                <TextView android:id="@+id/tvHomeCategory" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="10dp" android:paddingTop="5dp" android:paddingEnd="10dp" android:paddingBottom="5dp" android:text="" tools:text="Musik" android:textColor="#145BE8" android:textSize="11sp" android:textStyle="bold" />
+            </com.google.android.material.card.MaterialCardView>
+        </FrameLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="10dp" android:paddingTop="8dp" android:paddingEnd="10dp" android:paddingBottom="8dp">
+            <TextView android:id="@+id/tvHomeEventTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="34dp" android:text="" tools:text="Senja di Kota Lama" android:textColor="#102A43" android:textSize="14sp" android:textStyle="bold" android:maxLines="2" android:ellipsize="end" android:includeFontPadding="false" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="4dp">
+                <TextView android:id="@+id/tvHomeEventDate" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="0dp" android:text="" tools:text="7 Nov 2026" android:textColor="#526680" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" android:layout_weight="1" />
+                <TextView android:id="@+id/tvHomeEventLocation" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="0dp" android:text="" tools:text="Semarang" android:textColor="#526680" android:textSize="11sp" android:maxLines="1" android:ellipsize="end" android:layout_weight="0.8" android:layout_marginStart="6dp" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:orientation="horizontal" android:gravity="center_vertical">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mulai dari" android:textColor="#718096" android:textSize="11sp" />
+                    <TextView android:id="@+id/tvHomeEventPrice" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="3dp" android:text="" tools:text="Rp75.000" android:textColor="#145BE8" android:textSize="16sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end" android:includeFontPadding="false" />
+                </LinearLayout>
+                <com.google.android.material.card.MaterialCardView android:id="@+id/btnHomeEventDetail" android:layout_width="40dp" android:layout_height="40dp" android:clickable="true" android:focusable="true" android:contentDescription="Lihat detail acara" app:cardBackgroundColor="#145BE8" app:cardCornerRadius="22dp" app:cardElevation="0dp">
+                    <TextView android:layout_width="match_parent" android:layout_height="match_parent" android:gravity="center" android:text="→" android:textColor="#FFFFFF" android:textSize="25sp" android:importantForAccessibility="no" />
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

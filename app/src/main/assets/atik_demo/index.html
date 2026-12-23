@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0b4ccc">
+  <meta name="description" content="ATIK Asisten Tiket — pratinjau interaktif 24 layar dan 3 dialog untuk presentasi client, dengan data simulasi.">
+  <title>ATIK — Pratinjau Interaktif Client</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="presentation" id="presentation">
+    <aside class="preview-sidebar" id="previewSidebar">
+      <div class="sidebar-brand"><div class="tiny-logo">A</div><div><strong>ATIK</strong><span>Client Preview v2</span></div></div>
+      <p class="sidebar-description">Prototipe interaktif untuk meninjau 24 halaman dan 3 pop-up. Semua transaksi, angka, akun, dan check-in adalah data contoh.</p>
+      <div class="sidebar-title">AKSES CEPAT</div>
+      <div class="sidebar-links" id="sidebarLinks"></div>
+      <div class="sidebar-foot">Pratinjau offline • Bukan sistem produksi<br>Transaksi tidak menggunakan uang asli</div>
+    </aside>
+    <main class="preview-stage">
+      <div class="stage-top"><span>ATIK • Pratinjau alur pembeli & penyelenggara</span><div class="stage-actions"><button id="resetDemo" type="button">Atur ulang demo</button><button id="roleSwitch" type="button">Alihkan ke EO</button></div></div>
+      <div class="phone-frame"><div class="phone-screen" id="phoneScreen">
+        <div class="system-status" id="systemStatus"><span>21:15</span><span class="status-camera"></span><span class="status-right">▰ ▴ ▣ 100%</span></div>
+        <div class="app-viewport" id="app" aria-live="polite"></div>
+        <div class="system-bottom"><span></span></div>
+      </div></div>
+      <div class="stage-caption">Klik layar, navigasi bawah, atau daftar halaman di kiri. Jalur pemesanan, filter, check-in, dan promosi dapat didemokan tanpa koneksi server.</div>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

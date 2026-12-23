@@ -1,0 +1,5 @@
+<resources>
+ <style name="AtikEofText"><item name="android:textColor">@color/atik_eof_navy</item><item name="android:textSize">14sp</item><item name="android:fontFamily">sans</item></style>
+ <style name="AtikEofHeading" parent="AtikEofText"><item name="android:textSize">17sp</item><item name="android:textStyle">bold</item></style>
+ <style name="AtikEofInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox"><item name="boxCornerRadiusTopStart">10dp</item><item name="boxCornerRadiusTopEnd">10dp</item><item name="boxCornerRadiusBottomStart">10dp</item><item name="boxCornerRadiusBottomEnd">10dp</item><item name="boxBackgroundColor">@color/atik_eof_white</item><item name="boxStrokeColor">@color/atik_eof_blue</item></style>
+</resources>

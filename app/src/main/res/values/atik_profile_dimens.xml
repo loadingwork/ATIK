@@ -1,0 +1,10 @@
+<resources>
+    <dimen name="atik_profile_screen_padding">18dp</dimen>
+    <dimen name="atik_profile_card_radius">18dp</dimen>
+    <dimen name="atik_profile_button_radius">14dp</dimen>
+    <dimen name="atik_profile_input_height">52dp</dimen>
+    <dimen name="atik_profile_menu_row_height">64dp</dimen>
+    <dimen name="atik_profile_avatar_size">84dp</dimen>
+    <dimen name="atik_profile_section_gap">20dp</dimen>
+    <dimen name="atik_profile_element_gap">12dp</dimen>
+</resources>

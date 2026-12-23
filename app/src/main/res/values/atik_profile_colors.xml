@@ -1,0 +1,11 @@
+<resources>
+    <color name="atik_profile_primary">#0759F8</color>
+    <color name="atik_profile_primary_dark">#0640CB</color>
+    <color name="atik_profile_cyan">#00D5EA</color>
+    <color name="atik_profile_navy">#0B193F</color>
+    <color name="atik_profile_page">#F3F8FF</color>
+    <color name="atik_profile_border">#C5D7F1</color>
+    <color name="atik_profile_secondary_text">#5A6B85</color>
+    <color name="atik_profile_success">#12B76A</color>
+    <color name="atik_profile_danger">#F04438</color>
+</resources>

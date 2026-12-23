@@ -1,0 +1,77 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:tools="http://schemas.android.com/tools" tools:context=".MainActivity" android:id="@+id/main" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#FFFFFF" android:focusableInTouchMode="true">
+    <androidx.core.widget.NestedScrollView android:id="@+id/homeScroll" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:fillViewport="true" android:clipToPadding="false" android:overScrollMode="never">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:paddingBottom="24dp">
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="#0659CB">
+                <ImageView android:id="@+id/imgHomeBackground" android:layout_width="0dp" android:layout_height="0dp" tools:src="@drawable/bg_atik_header_illustration" android:scaleType="centerCrop" android:importantForAccessibility="no" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent"/>
+                <LinearLayout android:id="@+id/header" android:layout_width="0dp" android:layout_height="wrap_content" android:orientation="vertical" android:paddingStart="18dp" android:paddingTop="8dp" android:paddingEnd="18dp" android:paddingBottom="26dp" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintBottom_toBottomOf="parent">
+                    <LinearLayout android:layout_width="match_parent" android:layout_height="48dp" android:orientation="horizontal" android:gravity="center_vertical">
+                        <ImageView android:id="@+id/imgHomeLogo" android:layout_width="102dp" android:layout_height="36dp" android:scaleType="fitStart" tools:src="@drawable/logo" android:contentDescription="ATIK, Asisten Tiket"/>
+                        <Space android:layout_width="0dp" android:layout_height="1dp" android:layout_weight="1"/>
+                        <ImageButton android:id="@+id/btnHeaderNotification" android:layout_width="48dp" android:layout_height="48dp" android:padding="12dp" android:background="?attr/selectableItemBackgroundBorderless" android:src="@drawable/ic_bell" app:tint="#FFFFFF" android:contentDescription="Buka ringkasan pesanan"/>
+                    </LinearLayout>
+                    <TextView android:id="@+id/tvHomeGreeting" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Mau seru-seruan di mana?" android:textColor="#FFFFFF" android:textSize="20sp" android:fontFamily="sans-serif" android:textStyle="bold"/>
+                    <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="48dp" android:layout_marginTop="10dp" app:cardBackgroundColor="#FFFFFF" app:cardCornerRadius="17dp" app:cardElevation="0dp" app:strokeWidth="0dp">
+                        <LinearLayout android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="14dp" android:paddingEnd="14dp">
+                            <ImageView android:layout_width="22dp" android:layout_height="22dp" android:src="@drawable/ic_search" app:tint="#102A43" android:importantForAccessibility="no"/>
+                            <EditText android:id="@+id/etCari" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:layout_marginStart="10dp" android:padding="0dp" android:background="@null" android:hint="Cari konser, festival, workshop..." android:textColor="#102A43" android:textColorHint="#718096" android:textSize="13sp" android:singleLine="true" android:inputType="text" android:imeOptions="actionSearch"/>
+                        </LinearLayout>
+                    </com.google.android.material.card.MaterialCardView>
+                </LinearLayout>
+            <ImageView android:layout_width="0dp" android:layout_height="26dp" android:src="@drawable/bg_atik_header_wave" android:scaleType="fitXY" android:importantForAccessibility="no" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintBottom_toBottomOf="parent"/></androidx.constraintlayout.widget.ConstraintLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvHomeBanner" tools:listitem="@layout/item_home_banner" tools:itemCount="1" tools:visibility="visible" android:layout_width="match_parent" android:layout_height="154dp" android:layout_marginStart="16dp" android:layout_marginTop="8dp" android:layout_marginEnd="16dp" android:clipToPadding="false" android:overScrollMode="never" android:nestedScrollingEnabled="false" android:visibility="gone"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:paddingStart="16dp" android:paddingEnd="16dp" android:layout_marginTop="12dp"><TextView android:layout_width="0dp" android:layout_height="wrap_content" android:paddingStart="0dp" android:paddingEnd="0dp" android:text="Jelajahi Kategori" android:textColor="#102A43" android:textSize="16sp" android:textStyle="bold" android:includeFontPadding="false" android:layout_weight="1"/>
+            <TextView android:id="@+id/btnSeeAllCategories" android:layout_width="wrap_content" android:layout_height="48dp" android:gravity="center" android:paddingStart="12dp" android:text="Lihat semua  ›" android:textColor="#145BE8" android:textSize="12sp" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackgroundBorderless" android:contentDescription="Lihat semua kategori acara"/></LinearLayout><HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:paddingStart="16dp" android:paddingEnd="16dp" android:clipToPadding="false" android:scrollbars="none" android:overScrollMode="never">
+                <LinearLayout android:id="@+id/llKategori" android:layout_width="wrap_content" android:layout_height="wrap_content" android:orientation="horizontal">
+                    <LinearLayout android:layout_width="68dp" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:visibility="gone" tools:visibility="visible">
+                        <ImageView android:layout_width="50dp" android:layout_height="50dp" tools:src="@drawable/ic_category_music" android:scaleType="fitCenter" android:contentDescription="@null"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Musik" android:textSize="11sp" android:textColor="#102A43"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="68dp" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:visibility="gone" tools:visibility="visible">
+                        <ImageView android:layout_width="50dp" android:layout_height="50dp" tools:src="@drawable/ic_category_sport" android:scaleType="fitCenter" android:contentDescription="@null"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Olahraga" android:textSize="11sp" android:textColor="#102A43"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="68dp" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:visibility="gone" tools:visibility="visible">
+                        <ImageView android:layout_width="50dp" android:layout_height="50dp" tools:src="@drawable/ic_category_workshop" android:scaleType="fitCenter" android:contentDescription="@null"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Workshop" android:textSize="11sp" android:textColor="#102A43"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="68dp" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:visibility="gone" tools:visibility="visible">
+                        <ImageView android:layout_width="50dp" android:layout_height="50dp" tools:src="@drawable/ic_category_art" android:scaleType="fitCenter" android:contentDescription="@null"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Pameran" android:textSize="11sp" android:textColor="#102A43"/>
+                    </LinearLayout>
+                    <LinearLayout android:layout_width="68dp" android:layout_height="wrap_content" android:orientation="vertical" android:gravity="center" android:visibility="gone" tools:visibility="visible">
+                        <ImageView android:layout_width="50dp" android:layout_height="50dp" tools:src="@drawable/ic_category_talkshow" android:scaleType="fitCenter" android:contentDescription="@null"/>
+                        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Talkshow" android:textSize="11sp" android:textColor="#102A43"/>
+                    </LinearLayout>
+                </LinearLayout>
+            </HorizontalScrollView>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:paddingStart="16dp" android:paddingEnd="16dp" android:gravity="center_vertical" android:orientation="horizontal">
+                <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Rekomendasi untukmu" android:textColor="#102A43" android:textSize="16sp" android:textStyle="bold" android:includeFontPadding="false"/>
+                <TextView android:id="@+id/btnSeeAllEvents" android:layout_width="wrap_content" android:layout_height="48dp" android:gravity="center" android:paddingStart="4dp" android:text="Lihat semua" android:textColor="#145BE8" android:textSize="11sp" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackgroundBorderless"/>
+                <com.google.android.material.button.MaterialButton android:id="@+id/btnReloadCatalog" style="@style/Widget.Material3.Button.TextButton" android:layout_width="40dp" android:layout_height="48dp" android:text="↻" android:textAllCaps="false" android:textColor="#145BE8" android:textSize="26sp" android:minWidth="0dp" android:padding="0dp" android:contentDescription="Muat ulang acara" android:insetTop="0dp" android:insetBottom="0dp"/>
+            </LinearLayout>
+            <TextView android:id="@+id/tvCatalogFilter" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Semua kategori" android:textColor="#718096" android:textSize="11sp" android:paddingStart="16dp" android:paddingEnd="16dp" android:maxLines="1" android:ellipsize="end" android:layout_marginBottom="4dp"/>
+            <LinearLayout android:id="@+id/catalogStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center" android:orientation="vertical" android:padding="20dp" android:visibility="gone">
+                <ProgressBar android:id="@+id/catalogProgress" android:layout_width="32dp" android:layout_height="32dp" android:indeterminateTint="#145BE8" android:visibility="gone"/>
+                <TextView android:id="@+id/tvCatalogStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:gravity="center" android:textColor="#718096" android:textSize="13sp" android:accessibilityLiveRegion="polite"/>
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvEvent" tools:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" tools:orientation="horizontal" tools:listitem="@layout/item_event_home" tools:itemCount="2" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16dp" android:paddingEnd="16dp" android:clipToPadding="false" android:nestedScrollingEnabled="false" android:overScrollMode="never"/>
+            <LinearLayout android:id="@+id/nearbySection" tools:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:paddingStart="16dp" android:paddingEnd="16dp" android:orientation="vertical" android:visibility="gone">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:gravity="center_vertical" android:orientation="horizontal">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Acara Terdekat" android:textColor="#102A43" android:textSize="16sp" android:textStyle="bold" android:includeFontPadding="false"/>
+                    <TextView android:id="@+id/btnHomeCity" android:layout_width="wrap_content" android:layout_height="48dp" android:gravity="center" android:paddingStart="10dp" android:text="Semarang · Ubah" android:textColor="#145BE8" android:textSize="12sp" android:clickable="true" android:focusable="true" android:background="?attr/selectableItemBackgroundBorderless"/>
+                </LinearLayout>
+                <TextView android:id="@+id/tvNearbyEmpty" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingTop="8dp" android:paddingBottom="16dp" android:textColor="#718096" android:textSize="13sp" android:visibility="gone"/>
+                <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvNearby" tools:listitem="@layout/item_event_near" tools:itemCount="1" android:layout_width="match_parent" android:layout_height="wrap_content" android:clipToPadding="false" android:nestedScrollingEnabled="false" android:overScrollMode="never"/>
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <com.google.android.gms.ads.AdView
+        android:id="@+id/adViewHome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        app:adSize="BANNER"
+        app:adUnitId="@string/admob_banner_home" />
+    <include layout="@layout/layout_bottom_nav"/>
+</LinearLayout>

@@ -1,0 +1,15 @@
+# Copy values into local.properties; do not commit the resulting file.
+# Example path on Windows: sdk.dir=C\:\Android\Sdk
+sdk.dir=
+ATIK_SUPABASE_URL=https://YOUR-PROJECT.supabase.co
+ATIK_SUPABASE_PUBLISHABLE_KEY=sb_publishable_YOUR_PUBLIC_KEY
+
+# Optional: Production AdMob IDs (defaults to Google Test IDs if omitted)
+# ATIK_ADMOB_APP_ID=ca-app-pub-XXXXXXXXXXXXXXXX~YYYYYYYYYY
+# ATIK_ADMOB_BANNER_HOME=ca-app-pub-XXXXXXXXXXXXXXXX/ZZZZZZZZZZ
+
+# Optional: Release signing keystore (relative to project root or absolute)
+# ATIK_STORE_FILE=keystore/atik-release.jks
+# ATIK_STORE_PASSWORD=
+# ATIK_KEY_ALIAS=
+# ATIK_KEY_PASSWORD=

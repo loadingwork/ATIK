@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="atik_pz_primary">#075AF0</color>
+    <color name="atik_pz_primary_dark">#064DB8</color>
+    <color name="atik_pz_cyan">#0DD9ED</color>
+    <color name="atik_pz_navy">#0A204E</color>
+    <color name="atik_pz_bg">#F1F7FF</color>
+    <color name="atik_pz_white">#FFFFFF</color>
+    <color name="atik_pz_outline">#DBE8F9</color>
+    <color name="atik_pz_secondary">#52647D</color>
+    <color name="atik_pz_pale_blue">#E9F3FF</color>
+    <color name="atik_pz_success">#167A55</color>
+    <color name="atik_pz_success_bg">#E5F8EE</color>
+    <color name="atik_pz_warning">#A66B0A</color>
+    <color name="atik_pz_warning_bg">#FFF4D9</color>
+    <color name="atik_pz_danger">#C92D42</color>
+    <color name="atik_pz_danger_bg">#FFE9ED</color>
+    <color name="atik_pz_transparent">#00000000</color>
+</resources>

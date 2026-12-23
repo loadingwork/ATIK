@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "pages": 24,
+  "popups": 3,
+  "testCases": 27,
+  "flow": "Home → Detail → Ticket → Buyer; EO → Acara → Promosi → Campaign",
+  "note": "Node VM DOM harness only; does not verify visual rendering or Android compilation"
+}

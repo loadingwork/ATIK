@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Atik" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/atik_blue</item><item name="colorOnPrimary">@color/white</item></style>
+</resources>

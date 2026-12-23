@@ -1,0 +1,5 @@
+<resources>
+ <color name="atik_eof_blue">#125AF2</color><color name="atik_eof_navy">#102A43</color>
+ <color name="atik_eof_muted">#596C80</color><color name="atik_eof_background">#F5F8FC</color>
+ <color name="atik_eof_border">#DCE4EE</color><color name="atik_eof_white">#FFFFFF</color>
+</resources>

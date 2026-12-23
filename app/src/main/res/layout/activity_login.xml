@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/loginRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_auth_screen">
+
+    <!-- Seluruh konten dapat digulir. -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/loginScroll"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        android:clipToPadding="false"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="16dp"
+            android:paddingTop="20dp"
+            android:paddingEnd="16dp"
+            android:paddingBottom="24dp">
+
+            <!-- Header menggunakan logo asli ATIK. -->
+            <include layout="@layout/layout_login_header" />
+
+            <!-- Bentuk tiket digambar oleh komponen Kotlin. -->
+            <com.kelompok7.atik.auth.ui.TicketFormLayout
+                android:id="@+id/loginTicketPanel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingStart="22dp"
+                android:paddingTop="28dp"
+                android:paddingEnd="22dp"
+                android:paddingBottom="28dp">
+
+                <!-- 1. JUDUL -->
+                <TextView
+                    android:id="@+id/tvLoginTitle"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif"
+                    android:text="@string/auth_login_title"
+                    android:textColor="@color/auth_heading"
+                    android:textSize="28sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="@string/auth_login_description"
+                    android:textColor="@color/auth_body"
+                    android:textSize="15sp"
+                    android:lineSpacingExtra="3dp" />
+
+                <!-- 2. PILIHAN JENIS AKUN -->
+                <com.google.android.material.button.MaterialButtonToggleGroup
+                    android:id="@+id/loginRoleGroup"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:contentDescription="@string/auth_role_label"
+                    app:singleSelection="true"
+                    app:selectionRequired="true"
+                    app:checkedButton="@id/btnRoleBuyer"
+                    app:innerCornerSize="14dp">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnRoleBuyer"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:minWidth="0dp"
+                        android:minHeight="52dp"
+                        android:paddingStart="6dp"
+                        android:paddingEnd="6dp"
+                        android:text="@string/auth_role_buyer"
+                        android:textAllCaps="false"
+                        android:textColor="@color/auth_role_text"
+                        android:textSize="13sp"
+                        app:backgroundTint="@color/auth_role_background"
+                        app:strokeWidth="0dp"
+                        app:cornerRadius="14dp"
+                        app:icon="@drawable/ic_auth_person"
+                        app:iconSize="20dp"
+                        app:iconPadding="6dp"
+                        app:iconGravity="textStart"
+                        app:iconTint="@color/auth_role_text" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnRoleEo"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:minWidth="0dp"
+                        android:minHeight="52dp"
+                        android:paddingStart="6dp"
+                        android:paddingEnd="6dp"
+                        android:text="@string/auth_role_eo"
+                        android:textAllCaps="false"
+                        android:textColor="@color/auth_role_text"
+                        android:textSize="13sp"
+                        app:backgroundTint="@color/auth_role_background"
+                        app:strokeWidth="0dp"
+                        app:cornerRadius="14dp"
+                        app:icon="@drawable/ic_auth_team"
+                        app:iconSize="20dp"
+                        app:iconPadding="6dp"
+                        app:iconGravity="textStart"
+                        app:iconTint="@color/auth_role_text" />
+
+                </com.google.android.material.button.MaterialButtonToggleGroup>
+
+                <!-- Penanda posisi garis perforasi dan cekungan samping. -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:tag="ticket_perforation"
+                    android:importantForAccessibility="no" />
+
+                <!-- 3. EMAIL -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:labelFor="@id/etLoginEmail"
+                    android:text="@string/auth_email_label"
+                    android:textColor="@color/auth_heading"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/emailInputLayout"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    app:hintEnabled="false"
+                    app:startIconDrawable="@drawable/ic_auth_email"
+                    app:startIconTint="@color/auth_body"
+                    app:boxBackgroundColor="@color/auth_surface"
+                    app:boxStrokeColor="@color/auth_input_stroke"
+                    app:boxCornerRadiusTopStart="12dp"
+                    app:boxCornerRadiusTopEnd="12dp"
+                    app:boxCornerRadiusBottomStart="12dp"
+                    app:boxCornerRadiusBottomEnd="12dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etLoginEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:minHeight="56dp"
+                        android:hint="@string/auth_email_placeholder"
+                        android:inputType="textEmailAddress"
+                        android:autofillHints="emailAddress"
+                        android:imeOptions="actionNext"
+                        android:singleLine="true"
+                        android:textColor="@color/auth_heading"
+                        android:textColorHint="@color/auth_body"
+                        android:textSize="16sp" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- 4. KATA SANDI -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="18dp"
+                    android:labelFor="@id/etLoginPassword"
+                    android:text="@string/auth_password_label"
+                    android:textColor="@color/auth_heading"
+                    android:textSize="15sp"
+                    android:textStyle="bold" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/passwordInputLayout"
+                    style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    app:hintEnabled="false"
+                    app:startIconDrawable="@drawable/ic_auth_lock"
+                    app:startIconTint="@color/auth_body"
+                    app:endIconMode="password_toggle"
+                    app:endIconTint="@color/auth_body"
+                    app:boxBackgroundColor="@color/auth_surface"
+                    app:boxStrokeColor="@color/auth_outline"
+                    app:boxCornerRadiusTopStart="12dp"
+                    app:boxCornerRadiusTopEnd="12dp"
+                    app:boxCornerRadiusBottomStart="12dp"
+                    app:boxCornerRadiusBottomEnd="12dp">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/etLoginPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:minHeight="56dp"
+                        android:inputType="textPassword"
+                        android:autofillHints="password"
+                        android:imeOptions="actionDone"
+                        android:singleLine="true"
+                        android:saveEnabled="false"
+                        android:textColor="@color/auth_heading"
+                        android:textSize="16sp" />
+
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- 5. TOMBOL MASUK -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnLogin"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:minHeight="56dp"
+                    android:text="@string/auth_login_action"
+                    android:textAllCaps="false"
+                    android:textColor="@color/auth_surface"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    app:backgroundTint="@color/auth_primary"
+                    app:cornerRadius="14dp"
+                    app:icon="@drawable/ic_auth_arrow"
+                    app:iconTint="@color/auth_surface"
+                    app:iconSize="24dp"
+                    app:iconPadding="12dp"
+                    app:iconGravity="textEnd" />
+
+                <!-- 6. AJAKAN DAFTAR
+                     Flow membuat keduanya sebaris jika ruang cukup,
+                     dan membungkus ketika layar sempit/font besar. -->
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp">
+
+                    <TextView
+                        android:id="@+id/tvRegisterQuestion"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/auth_register_question"
+                        android:textColor="@color/auth_body"
+                        android:textSize="14sp" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnOpenRegister"
+                        style="@style/Widget.Material3.Button.TextButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:minWidth="0dp"
+                        android:minHeight="48dp"
+                        android:paddingStart="6dp"
+                        android:paddingEnd="6dp"
+                        android:text="@string/auth_register_action"
+                        android:textAllCaps="false"
+                        android:textColor="@color/auth_primary"
+                        android:textSize="14sp"
+                        android:textStyle="bold" />
+
+                    <androidx.constraintlayout.helper.widget.Flow
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        app:constraint_referenced_ids="tvRegisterQuestion,btnOpenRegister"
+                        app:flow_wrapMode="chain"
+                        app:flow_horizontalStyle="packed"
+                        app:flow_horizontalGap="2dp"
+                        app:flow_verticalAlign="center"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </com.kelompok7.atik.auth.ui.TicketFormLayout>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

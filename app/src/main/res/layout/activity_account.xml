@@ -1,0 +1,943 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/accountRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/atik_pz_bg">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <!-- PROFILE HERO FRAME (HEADER + FLOATING CARDS) -->
+            <FrameLayout
+                android:id="@+id/profileHero"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clipChildren="false"
+                android:clipToPadding="false"
+                android:layout_marginBottom="16dp">
+
+                <!-- Latar dekorasi di BELAKANG -->
+                <FrameLayout
+                    android:id="@+id/accountHeader"
+                    android:layout_width="match_parent"
+                    android:layout_height="188dp">
+
+                    <ImageView
+                        android:id="@+id/ivAccountHeaderArt"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:src="@drawable/atik_pz_header_pembeli_dekorasi"
+                        android:scaleType="centerCrop"
+                        android:importantForAccessibility="no" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="20dp"
+                        android:layout_marginTop="24dp">
+
+                        <TextView
+                            android:id="@+id/tvHeaderTitle"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:text="@string/account_title"
+                            android:textColor="#FFFFFF"
+                            android:textSize="24sp"
+                            android:fontFamily="sans-serif-medium" />
+
+                        <ImageView
+                            android:id="@+id/ivAccountLogo"
+                            android:layout_width="104dp"
+                            android:layout_height="42dp"
+                            android:src="@drawable/logo"
+                            android:scaleType="fitCenter"
+                            android:importantForAccessibility="no" />
+
+                    </LinearLayout>
+                </FrameLayout>
+
+                <!-- KARTU PEMBELI -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/buyerContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginTop="124dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="4dp"
+                    app:strokeWidth="1dp"
+                    app:strokeColor="@color/atik_pz_outline">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                            <TextView
+                                android:id="@+id/tvAccountAvatar"
+                                android:layout_width="60dp"
+                                android:layout_height="60dp"
+                                android:background="@drawable/atik_profile_bg_avatar"
+                                android:gravity="center"
+                                android:text="BD"
+                                android:textColor="@color/atik_pz_primary"
+                                android:textSize="22sp"
+                                android:textStyle="bold" />
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:orientation="vertical"
+                                android:layout_marginStart="12dp">
+
+                                <TextView
+                                    android:id="@+id/tvAccountName"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:text="Memuat profil..."
+                                    android:textColor="@color/atik_pz_navy"
+                                    android:textSize="18sp"
+                                    android:textStyle="bold"
+                                    android:maxLines="3"
+                                    android:ellipsize="end" />
+
+                                <TextView
+                                    android:id="@+id/tvAccountRoleBadge"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="6dp"
+                                    android:paddingHorizontal="10dp"
+                                    android:paddingVertical="4dp"
+                                    android:background="@drawable/atik_profile_bg_badge_user"
+                                    android:text="@string/role_buyer"
+                                    android:textSize="12sp"
+                                    android:textColor="@color/atik_pz_primary" />
+
+                            </LinearLayout>
+
+
+
+                        </LinearLayout>
+
+                        <!-- Action row below name: leave name full usable width on small phones. -->
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical"
+                            android:layout_marginTop="10dp">
+                            <TextView
+                                android:id="@+id/tvAccountLocation"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:textColor="@color/atik_pz_secondary"
+                                android:textSize="13sp" />
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btnEditProfileHeader"
+                                style="@style/Widget.Material3.Button.OutlinedButton"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:minHeight="48dp"
+                                android:layout_marginStart="8dp"
+                                android:text="Edit Profil"
+                                android:textAllCaps="false"
+                                android:textSize="12sp"
+                                android:textColor="@color/atik_pz_primary"
+                                app:strokeColor="@color/atik_pz_primary"
+                                app:strokeWidth="1dp"
+                                app:cornerRadius="10dp"
+                                app:icon="@drawable/atik_pz_ic_edit"
+                                app:iconSize="16dp"
+                                app:iconTint="@color/atik_pz_primary" />
+                        </LinearLayout>
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnSwitchToEo"
+                            style="@style/Widget.Material3.Button.OutlinedButton"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:minHeight="48dp"
+                            android:layout_marginTop="10dp"
+                            android:text="Beralih ke Mode EO"
+                            android:textAllCaps="false"
+                            android:textSize="13sp"
+                            android:visibility="gone"
+                            android:textColor="@color/atik_pz_primary"
+                            app:strokeColor="@color/atik_pz_primary"
+                            app:strokeWidth="1dp"
+                            app:cornerRadius="10dp" />
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- KARTU EO -->
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/eoContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginTop="124dp"
+                    android:visibility="gone"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardCornerRadius="20dp"
+                    app:cardElevation="4dp"
+                    app:strokeWidth="1dp"
+                    app:strokeColor="@color/atik_pz_outline">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="16dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:gravity="center_vertical">
+
+                            <TextView
+                                android:id="@+id/tvEoAvatar"
+                                android:layout_width="60dp"
+                                android:layout_height="60dp"
+                                android:background="@drawable/atik_profile_bg_avatar"
+                                android:gravity="center"
+                                android:text="BD"
+                                android:textColor="@color/atik_pz_primary"
+                                android:textSize="22sp"
+                                android:textStyle="bold" />
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:orientation="vertical"
+                                android:layout_marginStart="12dp">
+
+                                <LinearLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="horizontal"
+                                    android:gravity="center_vertical">
+
+                                    <TextView
+                                        android:id="@+id/tvEoName"
+                                        android:layout_width="0dp"
+                                        android:layout_height="wrap_content"
+                                        android:layout_weight="1"
+                                        android:text="Memuat organisasi..."
+                                        android:textColor="@color/atik_pz_navy"
+                                        android:textSize="18sp"
+                                        android:textStyle="bold"
+                                        android:maxLines="2"
+                                        android:ellipsize="end" />
+
+                                    <ImageView
+                                        android:id="@+id/ivEoVerifiedBadge"
+                                        android:layout_width="20dp"
+                                        android:layout_height="20dp"
+                                        android:layout_marginStart="4dp"
+                                        android:src="@drawable/atik_pz_ic_badge_check"
+                                        android:visibility="gone"
+                                        android:importantForAccessibility="no" />
+                                </LinearLayout>
+
+                                <TextView
+                                    android:id="@+id/tvEoRoleBadge"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginTop="4dp"
+                                    android:paddingHorizontal="8dp"
+                                    android:paddingVertical="3dp"
+                                    android:background="@drawable/atik_profile_bg_badge_user"
+                                    android:text="Event Organizer"
+                                    android:textColor="@color/atik_pz_primary"
+                                    android:textSize="11sp"
+                                    android:textStyle="bold" />
+
+                            </LinearLayout>
+
+
+
+                        </LinearLayout>
+
+                        <!-- BUTTON BERALIH KE MODE PEMBELI (WITH SWAP ARROWS ICON) -->
+                        <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnSwitchAccountMode"
+                            style="@style/Widget.Material3.Button.OutlinedButton"
+                            android:layout_width="match_parent"
+                            android:layout_height="42dp"
+                            android:layout_marginTop="10dp"
+                            android:text="⇄ Beralih ke Mode Pembeli"
+                            android:textAllCaps="false"
+                            android:textSize="13sp"
+                            android:textColor="@color/atik_pz_primary"
+                            app:strokeColor="@color/atik_pz_primary"
+                            app:strokeWidth="1.5dp"
+                            app:cornerRadius="10dp" />
+
+                        <TextView
+                            android:id="@+id/tvEoLocation"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:textColor="@color/atik_pz_secondary"
+                            android:textSize="13sp" />
+
+                    </LinearLayout>
+
+                </com.google.android.material.card.MaterialCardView>
+
+            </FrameLayout>
+
+            <!-- GRUP 1: AKTIVITAS SAYA / OPERASIONAL -->
+            <TextView
+                android:id="@+id/tvSection1Title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="18dp"
+                android:layout_marginBottom="8dp"
+                android:text="@string/account_section_my_activity"
+                android:textColor="@color/atik_pz_navy"
+                android:textSize="15sp"
+                android:fontFamily="sans-serif-medium" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="18dp"
+                android:layout_marginBottom="18dp"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="2dp"
+                app:strokeWidth="1dp"
+                app:strokeColor="@color/atik_pz_outline">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- MENU 1 -->
+                    <LinearLayout
+                        android:id="@+id/menuItem1"
+                        android:layout_width="match_parent"
+                        android:layout_height="64dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="16dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:background="?attr/selectableItemBackground">
+
+                        <ImageView
+                            android:id="@+id/ivMenu1"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/atik_pz_ic_ticket"
+                            app:tint="@color/atik_pz_primary"
+                            android:importantForAccessibility="no" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="14dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvMenu1Title"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/account_my_tickets"
+                                android:textColor="@color/atik_pz_navy"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/tvMenu1Sub"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/account_my_tickets_sub"
+                                android:textColor="@color/atik_pz_secondary"
+                                android:textSize="12sp" />
+
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/atik_pz_ic_chevron_right"
+                            app:tint="@color/atik_pz_secondary"
+                            android:importantForAccessibility="no" />
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/atik_pz_outline" />
+
+                    <!-- MENU 2 -->
+                    <LinearLayout
+                        android:id="@+id/menuItem2"
+                        android:layout_width="match_parent"
+                        android:layout_height="64dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="16dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:background="?attr/selectableItemBackground">
+
+                        <ImageView
+                            android:id="@+id/ivMenu2"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/atik_pz_ic_history"
+                            app:tint="@color/atik_pz_primary"
+                            android:importantForAccessibility="no" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="14dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvMenu2Title"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/account_order_history"
+                                android:textColor="@color/atik_pz_navy"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/tvMenu2Sub"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/account_order_history_sub"
+                                android:textColor="@color/atik_pz_secondary"
+                                android:textSize="12sp" />
+
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/atik_pz_ic_chevron_right"
+                            app:tint="@color/atik_pz_secondary"
+                            android:importantForAccessibility="no" />
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/atik_pz_outline" />
+
+                    <!-- MENU 3 -->
+                    <LinearLayout
+                        android:id="@+id/menuItem3"
+                        android:layout_width="match_parent"
+                        android:layout_height="64dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="16dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:background="?attr/selectableItemBackground">
+
+                        <ImageView
+                            android:id="@+id/ivMenu3"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/atik_pz_ic_heart"
+                            app:tint="@color/atik_pz_primary"
+                            android:importantForAccessibility="no" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="14dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvMenu3Title"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/account_favorites"
+                                android:textColor="@color/atik_pz_navy"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/tvMenu3Sub"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/account_favorites_sub"
+                                android:textColor="@color/atik_pz_secondary"
+                                android:textSize="12sp" />
+
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/atik_pz_ic_chevron_right"
+                            app:tint="@color/atik_pz_secondary"
+                            android:importantForAccessibility="no" />
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/atik_pz_outline" />
+
+                    <!-- MENU 4 -->
+                    <LinearLayout
+                        android:id="@+id/menuItem4"
+                        android:layout_width="match_parent"
+                        android:layout_height="64dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="16dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:background="?attr/selectableItemBackground">
+
+                        <ImageView
+                            android:id="@+id/ivMenu4"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/atik_pz_ic_voucher"
+                            app:tint="@color/atik_pz_primary"
+                            android:importantForAccessibility="no" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="14dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvMenu4Title"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/account_voucher_promo"
+                                android:textColor="@color/atik_pz_navy"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/tvMenu4Sub"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/account_voucher_promo_sub"
+                                android:textColor="@color/atik_pz_secondary"
+                                android:textSize="12sp" />
+
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/atik_pz_ic_chevron_right"
+                            app:tint="@color/atik_pz_secondary"
+                            android:importantForAccessibility="no" />
+
+                    </LinearLayout>
+
+                    <!-- MENU 5 (OPTIONAL NOTIFIKASI EO FOR EO MODE) -->
+                    <LinearLayout
+                        android:id="@+id/menuItem5"
+                        android:layout_width="match_parent"
+                        android:layout_height="64dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="16dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:visibility="gone"
+                        android:background="?attr/selectableItemBackground">
+
+                        <ImageView
+                            android:id="@+id/ivMenu5"
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/atik_pz_ic_bell"
+                            app:tint="@color/atik_pz_primary"
+                            android:importantForAccessibility="no" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="14dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:id="@+id/tvMenu5Title"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Notifikasi EO"
+                                android:textColor="@color/atik_pz_navy"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/tvMenu5Sub"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Atur pemberitahuan akun dan acara EO"
+                                android:textColor="@color/atik_pz_secondary"
+                                android:textSize="12sp" />
+
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/atik_pz_ic_chevron_right"
+                            app:tint="@color/atik_pz_secondary"
+                            android:importantForAccessibility="no" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- GRUP 2: AKUN / PENGATURAN -->
+            <TextView
+                android:id="@+id/tvSection2Title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="18dp"
+                android:layout_marginBottom="8dp"
+                android:text="@string/account_section_account"
+                android:textColor="@color/atik_pz_navy"
+                android:textSize="15sp"
+                android:fontFamily="sans-serif-medium" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="18dp"
+                android:layout_marginBottom="24dp"
+                app:cardBackgroundColor="#FFFFFF"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="2dp"
+                app:strokeWidth="1dp"
+                app:strokeColor="@color/atik_pz_outline">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+
+                    <!-- DATA PRIBADI -->
+                    <LinearLayout
+                        android:id="@+id/menuPersonalData"
+                        android:layout_width="match_parent"
+                        android:layout_height="64dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="16dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:background="?attr/selectableItemBackground">
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/atik_pz_ic_user"
+                            app:tint="@color/atik_pz_primary"
+                            android:importantForAccessibility="no" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="14dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/account_personal_data"
+                                android:textColor="@color/atik_pz_navy"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/account_personal_data_sub"
+                                android:textColor="@color/atik_pz_secondary"
+                                android:textSize="12sp" />
+
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/atik_pz_ic_chevron_right"
+                            app:tint="@color/atik_pz_secondary"
+                            android:importantForAccessibility="no" />
+
+                    </LinearLayout>
+
+                    <View
+                        android:id="@+id/dividerPaymentMethods"
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/atik_pz_outline" />
+
+                    <!-- METODE PEMBAYARAN (ONLY BUYER MODE) -->
+                    <LinearLayout
+                        android:id="@+id/menuPaymentMethods"
+                        android:layout_width="match_parent"
+                        android:layout_height="64dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="16dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:background="?attr/selectableItemBackground">
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/atik_pz_ic_credit_card"
+                            app:tint="@color/atik_pz_primary"
+                            android:importantForAccessibility="no" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="14dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/account_payment_methods"
+                                android:textColor="@color/atik_pz_navy"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/account_payment_methods_sub"
+                                android:textColor="@color/atik_pz_secondary"
+                                android:textSize="12sp" />
+
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/atik_pz_ic_chevron_right"
+                            app:tint="@color/atik_pz_secondary"
+                            android:importantForAccessibility="no" />
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/atik_pz_outline" />
+
+                    <!-- PRIVASI & KEAMANAN -->
+                    <LinearLayout
+                        android:id="@+id/menuPrivacySecurity"
+                        android:layout_width="match_parent"
+                        android:layout_height="64dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="16dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:background="?attr/selectableItemBackground">
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/atik_pz_ic_shield"
+                            app:tint="@color/atik_pz_primary"
+                            android:importantForAccessibility="no" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="14dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/account_privacy_security"
+                                android:textColor="@color/atik_pz_navy"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/account_privacy_security_sub"
+                                android:textColor="@color/atik_pz_secondary"
+                                android:textSize="12sp" />
+
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/atik_pz_ic_chevron_right"
+                            app:tint="@color/atik_pz_secondary"
+                            android:importantForAccessibility="no" />
+
+                    </LinearLayout>
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/atik_pz_outline" />
+
+                    <!-- BANTUAN -->
+                    <LinearLayout
+                        android:id="@+id/menuHelp"
+                        android:layout_width="match_parent"
+                        android:layout_height="64dp"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical"
+                        android:paddingHorizontal="16dp"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:background="?attr/selectableItemBackground">
+
+                        <ImageView
+                            android:layout_width="24dp"
+                            android:layout_height="24dp"
+                            android:src="@drawable/atik_pz_ic_help"
+                            app:tint="@color/atik_pz_primary"
+                            android:importantForAccessibility="no" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:layout_marginStart="14dp"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/account_help"
+                                android:textColor="@color/atik_pz_navy"
+                                android:textSize="14sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="@string/account_help_sub"
+                                android:textColor="@color/atik_pz_secondary"
+                                android:textSize="12sp" />
+
+                        </LinearLayout>
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:src="@drawable/atik_pz_ic_chevron_right"
+                            app:tint="@color/atik_pz_secondary"
+                            android:importantForAccessibility="no" />
+
+                    </LinearLayout>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- KELUAR AKUN (RED OUTLINED BUTTON) -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLogoutAccount"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="18dp"
+                android:minHeight="54dp"
+                android:text="@string/account_logout"
+                android:textAllCaps="false"
+                android:textColor="@color/atik_pz_danger"
+                app:strokeColor="@color/atik_pz_danger"
+                app:strokeWidth="1.5dp"
+                app:cornerRadius="16dp"
+                app:icon="@drawable/atik_pz_ic_logout"
+                app:iconTint="@color/atik_pz_danger"
+                app:iconGravity="textStart" />
+
+            <!-- FOOTER TEKS -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="28dp"
+                android:gravity="center"
+                android:text="@string/account_footer"
+                android:textColor="@color/atik_pz_secondary"
+                android:textSize="13sp" />
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- BOTTOM NAVIGATION BUYER (DEFAULT) -->
+    <include
+        android:id="@+id/navBuyerShell"
+        layout="@layout/layout_bottom_nav" />
+
+    <!-- BOTTOM NAVIGATION EO (5 POSISI WITH FAB) -->
+    <include
+        android:id="@+id/navEoShell"
+        layout="@layout/layout_bottom_nav_eo" />
+
+</LinearLayout>

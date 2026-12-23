@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">atik</string>
+    <string name="account_title">Akun</string>
+    <string name="account_edit_profile">Edit Profil</string>
+    <string name="account_section_my_activity">Aktivitas saya</string>
+    <string name="account_section_account">Akun</string>
+    <string name="account_my_tickets">Tiket Saya</string>
+    <string name="account_my_tickets_sub">Lihat tiket dan kode QR</string>
+    <string name="account_order_history">Riwayat Pesanan</string>
+    <string name="account_order_history_sub">Periksa pembelian sebelumnya</string>
+    <string name="account_favorites">Favorit</string>
+    <string name="account_favorites_sub">Acara yang kamu simpan</string>
+    <string name="account_voucher_promo">Voucher &amp; Promo</string>
+    <string name="account_voucher_promo_sub">Promo yang tersedia</string>
+    <string name="account_personal_data">Data Pribadi</string>
+    <string name="account_personal_data_sub">Kelola kontak dan domisili</string>
+    <string name="account_payment_methods">Metode Pembayaran</string>
+    <string name="account_payment_methods_sub">Atur pembayaran utama</string>
+    <string name="account_privacy_security">Privasi &amp; Keamanan</string>
+    <string name="account_privacy_security_sub">Password dan keamanan akun</string>
+    <string name="account_help">Bantuan</string>
+    <string name="account_help_sub">Temukan jawaban dan panduan</string>
+    <string name="account_logout">Keluar Akun</string>
+    <string name="account_footer">ATIK • Asisten Tiket</string>
+    <string name="profile_edit_title">Edit Profil</string>
+    <string name="profile_edit_sub">Perbarui informasi pribadi dan kontakmu.</string>
+    <string name="profile_save_changes">Simpan Perubahan</string>
+    <string name="profile_cancel">Batal</string>
+    <string name="profile_phone_hint">Digunakan sebagai kontak pembelian tiket.</string>
+    <string name="role_buyer">Pembeli Tiket</string>
+    <string name="role_eo">Event Organizer</string>
+    <string name="coming_soon">Segera hadir</string>
+    <string name="eo_form_event_time_hint">Jam acara</string>
+    <string name="support_email" translatable="false">bantuan@atik.example</string>
+    <string name="support_whatsapp" translatable="false">6281234567890</string>
+</resources>

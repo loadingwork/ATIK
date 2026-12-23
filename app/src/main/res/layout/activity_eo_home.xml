@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/eoRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F8FE"
+    android:orientation="vertical">
+
+    <!-- Header -->
+    <LinearLayout
+        android:id="@+id/eoHeader"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#0659CB"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingTop="14dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="18dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Panel Penyelenggara"
+            android:textColor="#CFE0FF"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvEoTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:text="Dashboard"
+            android:textColor="@color/white"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Konten 4 bagian -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+
+        <include android:id="@+id/secDashboard" layout="@layout/eo_section_dashboard"
+            android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <include android:id="@+id/secAcara" layout="@layout/eo_section_acara"
+            android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <include android:id="@+id/secCheckin" layout="@layout/eo_section_checkin"
+            android:layout_width="match_parent" android:layout_height="match_parent"/>
+        <include android:id="@+id/secPesanan" layout="@layout/eo_section_pesanan"
+            android:layout_width="match_parent" android:layout_height="match_parent"/>
+    </FrameLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E3EAF6"/>
+
+    <!-- Bottom navigation EO -->
+    <LinearLayout
+        android:id="@+id/eoNav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        android:orientation="horizontal"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp">
+
+        <LinearLayout android:id="@+id/navDashboard" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:gravity="center" android:orientation="vertical"
+            android:clickable="true" android:focusable="true" android:minHeight="56dp"
+            android:background="?attr/selectableItemBackgroundBorderless">
+            <ImageView android:id="@+id/icoDashboard" android:layout_width="24dp" android:layout_height="24dp"
+                android:src="@drawable/ic_eo_dashboard" android:importantForAccessibility="no"/>
+            <TextView android:id="@+id/lblDashboard" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:text="Dashboard" android:textSize="11sp"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/navAcara" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:gravity="center" android:orientation="vertical"
+            android:clickable="true" android:focusable="true" android:minHeight="56dp"
+            android:background="?attr/selectableItemBackgroundBorderless">
+            <ImageView android:id="@+id/icoAcara" android:layout_width="24dp" android:layout_height="24dp"
+                android:src="@drawable/ic_eo_event" android:importantForAccessibility="no"/>
+            <TextView android:id="@+id/lblAcara" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:text="Acara" android:textSize="11sp"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/navCheckin" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:gravity="center" android:orientation="vertical"
+            android:clickable="true" android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless">
+            <ImageView android:id="@+id/icoCheckin" android:layout_width="48dp" android:layout_height="48dp"
+                android:background="@drawable/bg_eo_fab" android:padding="12dp"
+                android:src="@drawable/ic_eo_scan" android:importantForAccessibility="no"/>
+            <TextView android:id="@+id/lblCheckin" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:text="Check-in" android:textSize="11sp"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/navPesanan" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:gravity="center" android:orientation="vertical"
+            android:clickable="true" android:focusable="true" android:minHeight="56dp"
+            android:background="?attr/selectableItemBackgroundBorderless">
+            <ImageView android:id="@+id/icoPesanan" android:layout_width="24dp" android:layout_height="24dp"
+                android:src="@drawable/ic_eo_receipt" android:importantForAccessibility="no"/>
+            <TextView android:id="@+id/lblPesanan" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:text="Pesanan" android:textSize="11sp"/>
+        </LinearLayout>
+
+        <LinearLayout android:id="@+id/navProfil" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:gravity="center" android:orientation="vertical"
+            android:clickable="true" android:focusable="true" android:minHeight="56dp"
+            android:background="?attr/selectableItemBackgroundBorderless">
+            <ImageView android:id="@+id/icoProfil" android:layout_width="24dp" android:layout_height="24dp"
+                android:src="@drawable/ic_eo_person" android:importantForAccessibility="no"/>
+            <TextView android:id="@+id/lblProfil" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:layout_marginTop="2dp" android:text="Profil" android:textSize="11sp"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

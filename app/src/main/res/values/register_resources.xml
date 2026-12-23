@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Judul -->
+    <string name="register_identity_title">Kenalan dulu, yuk</string>
+    <string name="register_identity_description">Isi identitas untuk akun dan pesanan tiketmu.</string>
+    <string name="register_eo_identity_title">Daftarkan akun pemilik</string>
+    <string name="register_eo_identity_description">Gunakan identitas pemilik yang bertanggung jawab atas akun EO.</string>
+
+    <!-- Peran dan tahapan -->
+    <string name="register_role_buyer">Akun pembeli</string>
+    <string name="register_role_eo">Akun penyelenggara</string>
+    <string name="register_step">Langkah %1$d dari %2$d</string>
+
+    <!-- Identitas -->
+    <string name="register_full_name_label">Nama lengkap</string>
+    <string name="register_full_name_hint">Masukkan nama lengkapmu</string>
+    <string name="register_full_name_helper">Nama ini digunakan sebagai identitas pembeli pada pesanan.</string>
+    <string name="register_nickname_label">Nama panggilan (opsional)</string>
+    <string name="register_nickname_hint">Kamu ingin dipanggil siapa?</string>
+
+    <!-- Navigasi -->
+    <string name="register_back">Kembali</string>
+    <string name="register_continue">Lanjutkan</string>
+
+</resources>
